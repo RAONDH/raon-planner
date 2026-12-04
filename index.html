@@ -63,6 +63,8 @@
   .cap { text-align: center; color: var(--muted); font-size: 14px; margin-top: 10px; }
 
   section { padding: 56px 0 0; }
+  .video-box { position: relative; width: 100%; max-width: 860px; margin: 18px auto 0; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  .video-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   h2 { font-size: clamp(22px, 3.6vw, 30px); margin: 0 0 8px; font-weight: 900; }
   .sub { color: var(--muted); margin: 0 0 24px; }
   .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -103,7 +105,7 @@
     <b>라온 플래너</b>
     <span class="grow"></span>
     <a href="#install">설치 방법</a>
-    <a href="https://www.youtube.com/playlist?list=PLGccqwGzrXdE" target="_blank" rel="noopener">사용법 영상</a>
+    <a href="#video">사용법 영상</a>
     <a href="manual.pdf" class="hide-m">설명서</a>
     <a href="https://open.kakao.com/o/ghZQNlXi" class="hide-m">문의</a>
   </header>
@@ -148,6 +150,16 @@
     </div>
     <p class="cap">일일 화면 — 왼쪽 면에 오늘 할 일과 일정, 오른쪽 면에 말씀·격언·일일 기록</p>
   </div>
+
+  <section id="video" style="text-align:center">
+    <h2>▶ 사용법 영상</h2>
+    <p class="sub">0편 소개(1분) → 1편 사용법(7분). 영상이 끝나면 다음 편으로 이어집니다.</p>
+    <div class="video-box">
+      <iframe id="video-player" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLGccqwGzrXdE" title="라온 플래너 쉽게 배우기 (0~1편)" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="cap"><a href="https://www.youtube.com/playlist?list=PLGccqwGzrXdE" target="_blank" rel="noopener">유튜브에서 재생목록으로 보기</a></p>
+  </section>
 
   <section>
     <h2>한 권의 수첩, 세 곳에서</h2>
